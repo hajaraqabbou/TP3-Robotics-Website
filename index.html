@@ -3,84 +3,182 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RoboGenius - Accueil</title>
 
-    <link rel="stylesheet"
-          href="assets/css/bootstrap.min.css">
-    <link rel="stylesheet"
-          href="assets/css/monstyle.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/monstyle.css">
 </head>
 
 <body>
-    
 
-<nav class="navbar navbar-light bg-white">
-    <div class="container-fluid d-flex align-items-center justify-content-between flex-nowrap">
+    <nav class="navbar navbar-light bg-white">
+        <div class="container navigation">
 
-        <a class="navbar-brand d-flex align-items-center" href="index.html">
-            <img src="assets/img/logoclubtp3.png"
-                 alt="Logo RoboGenius"
-                 width="45">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/img/logoclubtp3.png" alt="Logo RoboGenius">
+                <span>ROBOGENIUS</span>
+            </a>
 
-            <span class="ms-2 fw-bold text-primary">
-                ROBOGENIUS
-            </span>
-        </a>
+            <ul class="navbar-nav flex-row">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="projets.html">Projets</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="activities.html">Activités</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="apropos.html">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
 
-        <ul class="navbar-nav flex-row">
-            <li class="nav-item">
-                <a class="nav-link" href="index.html">Accueil</a>
-            </li>
+        </div>
+    </nav>
 
-            <li class="nav-item">
-                <a class="nav-link" href="projets.html">Projets</a>
-            </li>
+    <main>
 
-            <li class="nav-item">
-                <a class="nav-link" href="activities.html">Activités</a>
-            </li>
+        <section class="accueil">
+            <div class="container">
+                <div class="row align-items-center g-4">
 
-            <li class="nav-item">
-                <a class="nav-link" href="apropos.html">À propos</a>
-            </li>
+                    <div class="col-md-7">
 
-            <li class="nav-item">
-                <a class="nav-link" href="contact.html">Contact</a>
-            </li>
-        </ul>
+                        <p class="sur-titre">
+                            CLUB DE ROBOTIQUE — ENSA FÈS
+                        </p>
 
-    </div>
-</nav>
+                        <h1>
+                            Imaginer.<br>
+                            Construire.<br>
+                            <span>Innover.</span>
+                        </h1>
 
+                        <p class="intro">
+                            Découvrez l'univers de RoboGenius,
+                            une communauté d'étudiants passionnés
+                            par la robotique, la technologie
+                            et les projets en équipe.
+                        </p>
 
-    
-<section class="accueil">
-    <div class="container text-center">
+                        <a href="projets.html" class="btn btn-primary me-2 mb-2">
+                            Découvrir nos projets
+                        </a>
 
-        <h1>Bienvenue chez RoboGenius</h1>
+                        <a href="apropos.html" class="btn btn-outline-light mb-2">
+                            Découvrir le club
+                        </a>
 
-        <p>
-            Imaginer, construire et innover ensemble.
-            Découvrez l'univers de la robotique
-            au sein de notre club.
-        </p>
+                    </div>
 
-        <img src="assets/img/maskotte.png"
-             alt="Mascotte RoboGenius"
-             class="mascotte">
+                    <div class="col-md-5 text-center">
+                        <img src="assets/img/maskotte.png"
+                             alt="Mascotte RoboGenius"
+                             class="mascotte img-fluid">
+                    </div>
 
-        <br>
+                </div>
+            </div>
+        </section>
 
-        <a href="projets.html" class="btn btn-primary mt-4">
-            Découvrir nos projets
-        </a>
+        <section class="container my-5">
 
-    </div>
-</section>
+            <p class="sur-titre texte-accent text-center">
+                NOTRE UNIVERS
+            </p>
 
+            <h2 class="text-center mb-4">
+                De l'idée à la réalisation
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+
+                        <img src="assets/img/proj2.png"
+                             class="card-img-top"
+                             alt="Robot hexapode">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Projets robotiques</h5>
+
+                            <p class="card-text">
+                                Imaginer et construire des solutions en équipe.
+                            </p>
+
+                            <a href="projets.html">Voir les projets →</a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+
+                        <img src="assets/img/formationstp3.png"
+                             class="card-img-top"
+                             alt="Formation technique">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Apprendre ensemble</h5>
+
+                            <p class="card-text">
+                                Découvrir la programmation et l'électronique.
+                            </p>
+
+                            <a href="activities.html">Voir les activités →</a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+
+                        <img src="assets/img/Competitiontp3.png"
+                             class="card-img-top"
+                             alt="Compétition robotique">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Relever des défis</h5>
+
+                            <p class="card-text">
+                                Mettre nos connaissances en pratique.
+                            </p>
+
+                            <a href="activities.html">Découvrir les compétitions →</a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pied-page">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center">
+
+            <div>
+                <strong>RoboGenius</strong><br>
+                <small>Imaginer, construire et innover ensemble.</small>
+            </div>
+
+            <div>
+                <a href="https://robogenius.dev/">Site officiel du club</a><br>
+                <small>TP3 — Développement Web | Hajar Aqabbou</small>
+            </div>
+
+        </div>
+    </footer>
 
     <script src="assets/js/bootstrap.min.js"></script>
     <script src="assets/js/monscript.js"></script>

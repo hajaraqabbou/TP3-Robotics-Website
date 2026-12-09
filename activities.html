@@ -1,69 +1,128 @@
 
-<main class="container my-5">
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboGenius - Activités</title>
 
-    <h1 class="text-center mb-3">Nos activités</h1>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/monstyle.css">
+</head>
 
-    <p class="text-center mb-5">
-        Chez RoboGenius, nous apprenons et partageons
-        notre passion pour la technologie.
-    </p>
+<body>
 
-    <div class="row g-4">
+    <nav class="navbar navbar-light bg-white">
+        <div class="container navigation">
 
-        <div class="col-md-4">
-            <div class="card h-100">
-                <img src="assets/img/ateliertp3.png"
-                     class="card-img-top"
-                     alt="Atelier de robotique">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/img/logoclubtp3.png" alt="Logo RoboGenius">
+                <span>ROBOGENIUS</span>
+            </a>
 
-                <div class="card-body">
-                    <h5 class="card-title">
-                        Ateliers robotiques
-                    </h5>
-                    <p class="card-text">
-                        Découverte des composants électroniques,
-                        des capteurs et de la programmation Arduino.
-                    </p>
+            <ul class="navbar-nav flex-row">
+                <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                <li class="nav-item"><a class="nav-link active" href="activities.html">Activités</a></li>
+                <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <header class="page-entete text-center">
+        <div class="container">
+            <p class="sur-titre">ROBOGENIUS</p>
+            <h1>Nos activités</h1>
+            <p>
+                Chez RoboGenius, nous apprenons et partageons
+                notre passion pour la technologie.
+            </p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100">
+
+                    <img src="assets/img/ateliertp3.png"
+                         class="card-img-top"
+                         alt="Atelier robotique">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Ateliers robotiques</h5>
+
+                        <p class="card-text">
+                            Découverte des composants électroniques,
+                            des capteurs et de la programmation Arduino.
+                        </p>
+                    </div>
+
                 </div>
             </div>
-        </div>
 
-        <div class="col-md-4">
-            <div class="card h-100">
-                <img src="assets/img/formationstp3.png"
-                     class="card-img-top"
-                     alt="Formation technique">
+            <div class="col-md-4">
+                <div class="card h-100">
 
-                <div class="card-body">
-                    <h5 class="card-title">
-                        Formations techniques
-                    </h5>
-                    <p class="card-text">
-                        Apprentissage de la programmation
-                        et des outils utilisés en robotique.
-                    </p>
+                    <img src="assets/img/formationstp3.png"
+                         class="card-img-top"
+                         alt="Formation technique">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Formations techniques</h5>
+
+                        <p class="card-text">
+                            Apprentissage de la programmation
+                            et des outils utilisés en robotique.
+                        </p>
+                    </div>
+
                 </div>
             </div>
-        </div>
 
-        <div class="col-md-4">
-            <div class="card h-100">
-                <img src="assets/img/Competitiontp3.png"
-                     class="card-img-top"
-                     alt="Compétition robotique">
+            <div class="col-md-4">
+                <div class="card h-100">
 
-                <div class="card-body">
-                    <h5 class="card-title">
-                        Compétitions
-                    </h5>
-                    <p class="card-text">
-                        Des défis pour mettre en pratique
-                        nos connaissances et travailler en équipe.
-                    </p>
+                    <img src="assets/img/Competitiontp3.png"
+                         class="card-img-top"
+                         alt="Compétition robotique">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Compétitions</h5>
+
+                        <p class="card-text">
+                            Des défis pour mettre en pratique
+                            nos connaissances et travailler en équipe.
+                        </p>
+                    </div>
+
                 </div>
             </div>
+
         </div>
 
-    </div>
+    </main>
 
-</main>
+    <footer class="pied-page">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center">
+            <div>
+                <strong>RoboGenius</strong><br>
+                <small>Imaginer, construire et innover ensemble.</small>
+            </div>
+
+            <div>
+                <a href="https://robogenius.dev/">Site officiel du club</a><br>
+                <small>TP3 — Développement Web | Hajar Aqabbou</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/monscript.js"></script>
+
+</body>
+</html>

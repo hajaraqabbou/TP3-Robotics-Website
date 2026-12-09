@@ -1,65 +1,133 @@
 
-<main class="container my-5">
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboGenius - À propos</title>
 
-    <h1 class="text-center mb-4">
-        À propos de RoboGenius
-    </h1>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/monstyle.css">
+</head>
 
-    <div class="row align-items-center g-4 mb-5">
+<body>
 
-        <div class="col-md-4 text-center">
-            <img src="assets/img/maskotte.png"
-                 class="img-fluid"
-                 width="230"
-                 alt="Mascotte RoboGenius">
+    <nav class="navbar navbar-light bg-white">
+        <div class="container navigation">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/img/logoclubtp3.png" alt="Logo RoboGenius">
+                <span>ROBOGENIUS</span>
+            </a>
+
+            <ul class="navbar-nav flex-row">
+                <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                <li class="nav-item"><a class="nav-link" href="activities.html">Activités</a></li>
+                <li class="nav-item"><a class="nav-link active" href="apropos.html">À propos</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <header class="page-entete text-center">
+        <div class="container">
+            <p class="sur-titre">ROBOGENIUS</p>
+            <h1>À propos de RoboGenius</h1>
+            <p>Une communauté passionnée par la robotique et l'innovation.</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <div class="row align-items-center g-4 mb-5">
+
+            <div class="col-md-4 text-center">
+                <img src="assets/img/maskotte.png"
+                     class="img-fluid"
+                     width="230"
+                     alt="Mascotte RoboGenius">
+            </div>
+
+            <div class="col-md-8">
+                <h2>Qui sommes-nous ?</h2>
+
+                <p>
+                    RoboGenius est un club de robotique
+                    de l'ENSA Fès, réunissant des étudiants
+                    passionnés par l'innovation et la technologie.
+                </p>
+
+                <p>
+                    Le club permet à ses membres de développer
+                    leurs compétences techniques et de réaliser
+                    des projets robotiques en équipe.
+                </p>
+            </div>
+
         </div>
 
-        <div class="col-md-8">
-            <h2>Qui sommes-nous ?</h2>
+        <div class="row g-4">
 
-            <p>
-                RoboGenius est un club de robotique
-                de l'ENSA Fès, réunissant des étudiants
-                passionnés par l'innovation et la technologie.
-            </p>
+            <div class="col-md-6">
+                <div class="card p-4 h-100">
 
-            <p>
-                Le club permet à ses membres de développer
-                leurs compétences techniques et de réaliser
-                des projets robotiques en équipe.
-            </p>
+                    <h3>Notre histoire</h3>
+
+                    <p>
+                        RoboGenius est né d'une idée ambitieuse :
+                        transformer un parapluie ordinaire
+                        en parapluie volant.
+                    </p>
+
+                    <p>
+                        Cette idée a donné naissance à une communauté
+                        d'étudiants passionnés par la robotique,
+                        la création et l'innovation.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card p-4 h-100">
+
+                    <h3>Notre fondateur</h3>
+
+                    <h5>Anass Zine El Abidine</h5>
+
+                    <p>
+                        Fondateur du club RoboGenius,
+                        il est à l'origine du projet pilote
+                        du parapluie volant et a contribué
+                        à réunir les premiers membres du club
+                        à l'ENSA Fès.
+                    </p>
+
+                </div>
+            </div>
+
         </div>
 
-    </div>
+    </main>
 
-    <div class="card p-4 mb-4">
-        <h3>Notre histoire</h3>
+    <footer class="pied-page">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center">
+            <div>
+                <strong>RoboGenius</strong><br>
+                <small>Imaginer, construire et innover ensemble.</small>
+            </div>
 
-        <p>
-            RoboGenius est né d'une idée ambitieuse :
-            transformer un parapluie ordinaire
-            en parapluie volant.
-        </p>
+            <div>
+                <a href="https://robogenius.dev/">Site officiel du club</a><br>
+                <small>TP3 — Développement Web | Hajar Aqabbou</small>
+            </div>
+        </div>
+    </footer>
 
-        <p>
-            Cette idée a donné naissance à une communauté
-            d'étudiants passionnés par la robotique,
-            la création et l'innovation.
-        </p>
-    </div>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/monscript.js"></script>
 
-    <div class="card p-4">
-        <h3>Notre fondateur</h3>
-
-        <h5>Anass Zine El Abidine</h5>
-
-        <p>
-            Fondateur du club RoboGenius,
-            il est à l'origine du projet pilote
-            du parapluie volant et a contribué
-            à réunir les premiers membres du club
-            à l'ENSA Fès.
-        </p>
-    </div>
-
-</main>
+</body>
+</html>

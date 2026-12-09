@@ -1,109 +1,298 @@
 
-.navbar-brand img {
-    height: 45px;
-    width: auto;
+* {
+    box-sizing: border-box;
 }
 
-.nav-link {
-    margin-left: 15px;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f8f8;
+    color: #193b40;
 }
 
-.accueil {
-    background-color: #101d35;
-    color: white;
-    padding: 70px 20px;
-    min-height: 600px;
+a {
+    color: #126a78;
 }
 
-.accueil h1 {
-    font-size: 42px;
+a:hover {
+    color: #08464d;
+}
+
+h1, h2, h3, h4, h5 {
     font-weight: bold;
 }
 
-.accueil p {
-    margin: 20px auto;
-    max-width: 550px;
+/* Navigation */
+
+.navbar {
+    padding: 14px 0;
+    border-bottom: 1px solid #dce8e9;
 }
 
-
-.mascotte {
-    width: 190px;
-    max-width: 80%;
-    height: auto;
-    margin-top: 25px;
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
 .navbar-brand {
-    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.navbar-brand img {
+    height: 48px;
+    width: auto;
+}
+
+.navbar-brand span {
+    font-size: 17px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: #063336;
 }
 
 .navbar-nav {
-    gap: 22px;
+    gap: 8px;
+    flex-wrap: wrap;
 }
 
 .navbar-nav .nav-link {
-    color: #263746;
-    font-size: 13px;
-    white-space: nowrap;
-    margin-left: 0;
+    color: #193b40;
+    padding: 9px 12px;
+    border-radius: 6px;
+    font-size: 14px;
 }
 
-.navbar-nav .nav-link:hover {
-    color: #168ed1;
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #075c66;
+    background: #e3f3f3;
 }
 
+/* Page d'accueil */
 
-@media (max-width: 800px) {
-    .navbar-nav {
-        gap: 10px;
-    }
-
-    .navbar-nav .nav-link {
-        font-size: 11px;
-    }
-
-    .navbar-brand span {
-        font-size: 12px;
-    }
+.accueil {
+    background: #063336;
+    color: white;
+    padding: 85px 0;
 }
+
+.accueil h1 {
+    font-size: 64px;
+    line-height: 1.05;
+    margin: 18px 0 24px;
+}
+
+.accueil h1 span {
+    color: #72d9e4;
+}
+
+.sur-titre {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #8de3eb;
+    margin-bottom: 12px;
+}
+
+.texte-accent {
+    color: #126a78;
+}
+
+.intro {
+    max-width: 570px;
+    color: #e1efef;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.mascotte {
+    width: 330px;
+    max-width: 85%;
+    height: auto;
+}
+
+/* En-têtes des pages */
+
+.page-entete {
+    background: #063336;
+    color: white;
+    padding: 48px 15px;
+}
+
+.page-entete h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.page-entete p:last-child {
+    color: #d9eeee;
+    max-width: 650px;
+    margin: 12px auto 0;
+}
+
+/* Cartes */
 
 .card {
-    border: 1px solid #ddd;
-    border-radius: 15px;
+    border: 1px solid #dce8e9;
+    border-radius: 14px;
     overflow: hidden;
+    box-shadow: 0 4px 14px rgba(6, 51, 54, 0.06);
 }
 
 .card-img-top {
     width: 100%;
-    height: 200px;
+    height: 220px;
     object-fit: cover;
 }
 
+.card-body {
+    padding: 24px;
+}
+
 .card-title {
-    font-weight: bold;
-    color: #102238;
-}
-
-.card-text {
-    color: #596675;
-    line-height: 1.6;
-}
-
-main h1 {
-    color: #102238;
+    color: #063336;
     font-weight: bold;
 }
 
-main h2, main h3 {
-    color: #163b59;
-}
-
-main .card {
-    border: 1px solid #e0e5ea;
-    border-radius: 15px;
-}
-
+.card-text,
 main .card p {
-    color: #596675;
+    color: #4d6366;
     line-height: 1.7;
+}
+
+.card-body a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Boutons */
+
+.btn {
+    padding: 10px 18px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #126a78;
+    border-color: #126a78;
+    color: white;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: #08464d;
+    border-color: #08464d;
+}
+
+.accueil .btn-primary {
+    background: #72d9e4;
+    border-color: #72d9e4;
+    color: #063336;
+}
+
+.accueil .btn-primary:hover {
+    background: #a4ebef;
+    border-color: #a4ebef;
+}
+
+/* Formulaire */
+
+#formContact {
+    background: white;
+    padding: 28px;
+    border: 1px solid #dce8e9;
+    border-radius: 14px;
+}
+
+.form-control {
+    border-color: #c9dbdd;
+    padding: 12px;
+}
+
+.form-note {
+    font-size: 14px;
+    color: #4d6366;
+}
+
+#resultat {
+    color: #126a78;
+    font-weight: bold;
+}
+
+/* Footer */
+
+.pied-page {
+    background: #063336;
+    color: #e1efef;
+    padding: 26px 0;
+}
+
+.pied-page .container {
+    gap: 20px;
+}
+
+.pied-page a {
+    color: #8de3eb;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+    .navigation {
+        justify-content: center;
+    }
+
+    .navbar-nav {
+        justify-content: center;
+        gap: 2px;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .accueil {
+        padding: 45px 0;
+        text-align: center;
+    }
+
+    .accueil h1 {
+        font-size: 43px;
+    }
+
+    .intro {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 16px;
+    }
+
+    .mascotte {
+    width: 330px;
+    max-width: 85%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .page-entete {
+        padding: 35px 12px;
+    }
+
+    .page-entete h1 {
+        font-size: 30px;
+    }
+
+    #formContact {
+        padding: 18px;
+    }
+
 }
